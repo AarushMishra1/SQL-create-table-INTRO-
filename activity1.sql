@@ -1,0 +1,25 @@
+CREATE TABLE supplier (
+    SNO TEXT,
+    SNAME TEXT,
+    STATUS INTEGER,
+    CITY TEXT
+    );
+
+INSERT INTO supplier (SNO, SNAME, STATUS,CITY)
+VALUES
+('S1', 'SMITH', 20, 'NEW YORK'),
+('S2', 'JONES', 10, 'CHICAGO'),
+('S3', 'BLAKE', 30, 'LOS ANGELES'),
+('S4', 'CLARK', 20, 'PARIS'),
+('S5', 'ADAMS', 30, 'LONDON');
+
+SELECT * FROM supplier;
+
+SELECT * FROM supplier
+WHERE CITY = 'NEW YORK';
+
+SELECT * FROM supplier
+WHERE STATUS = '20';
+
+SELECT * FROM supplier
+WHERE CITY LIKE 'P%';
